@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Go Live Bangladesh</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --primary:#355E3B;
+    --accent:#D4A017;
+    --bg:#FDFBF7;
+    --text:#1C1C1C;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--bg);
+    overflow:hidden;
+}
+
+.hero{
+    height:100vh;
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.blob{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(80px);
+    opacity:.5;
+}
+
+.blob1{
+    width:400px;
+    height:400px;
+    background:#355E3B20;
+    top:-100px;
+    left:-100px;
+    animation:float 12s infinite ease-in-out;
+}
+
+.blob2{
+    width:350px;
+    height:350px;
+    background:#D4A01725;
+    bottom:-100px;
+    right:-100px;
+    animation:float 10s infinite ease-in-out reverse;
+}
+
+.blob3{
+    width:250px;
+    height:250px;
+    background:#355E3B15;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+@keyframes float{
+    50%{
+        transform:translateY(-40px) translateX(20px);
+    }
+}
+
+.container{
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+    z-index:2;
+}
+
+.content{
+    flex:1;
+}
+
+.badge{
+    display:inline-block;
+    padding:10px 20px;
+    background:white;
+    border:1px solid rgba(0,0,0,.08);
+    border-radius:50px;
+    font-size:14px;
+    margin-bottom:25px;
+}
+
+h1{
+    font-size:5rem;
+    line-height:1.1;
+    font-weight:800;
+    color:var(--text);
+}
+
+h1 span{
+    color:var(--primary);
+}
+
+p{
+    margin-top:25px;
+    max-width:550px;
+    color:#555;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.buttons{
+    margin-top:35px;
+    display:flex;
+    gap:15px;
+}
+
+.btn{
+    text-decoration:none;
+    padding:16px 32px;
+    border-radius:50px;
+    font-weight:600;
+}
+
+.btn-primary{
+    background:var(--primary);
+    color:white;
+}
+
+.btn-secondary{
+    background:white;
+    color:var(--text);
+    border:1px solid rgba(0,0,0,.08);
+}
+
+.visual{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.circle{
+    width:500px;
+    height:500px;
+    border-radius:50%;
+    background:linear-gradient(135deg, rgba(53,94,59,.12), rgba(212,160,23,.12));
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    animation:rotateSlow 20s linear infinite;
+}
+
+.circle-inner{
+    width:380px;
+    height:380px;
+    border-radius:50%;
+    background:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    animation:floatJar 4s ease-in-out infinite;
+}
+
+.logo-text h2{
+    font-size:2.8rem;
+    color:var(--primary);
+    text-align:center;
+}
+
+.logo-text p{
+    text-align:center;
+    font-size:15px;
+    color:#777;
+}
+
+@keyframes floatJar{
+    50%{transform:translateY(-15px);}
+}
+
+@keyframes rotateSlow{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+@media(max-width:992px){
+    .container{
+        flex-direction:column;
+        text-align:center;
+    }
+    h1{font-size:3rem;}
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+<div class="blob blob3"></div>
+
+<div class="container">
+
+    <div class="content">
+        <div class="badge">🇧🇩 Authentic Organic Bangladesh</div>
+
+        <h1>Pure Nature.<br><span>Real Bangladesh.</span></h1>
+
+        <p>Discover authentic organic goodness from rural Bangladesh. Fresh, pure and trusted products delivered to your home.</p>
+
+        <div class="buttons">
+            <a href="#" class="btn btn-primary">Explore Now</a>
+            <a href="#" class="btn btn-secondary">Our Story</a>
+        </div>
+    </div>
+
+    <div class="visual">
+        <div class="circle">
+            <div class="circle-inner">
+                <div class="logo-text">
+                    <h2>Go Live</h2>
+                    <p>Bangladesh</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</section>
+
+</body>
+</html>
